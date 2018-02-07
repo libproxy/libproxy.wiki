@@ -1,17 +1,12 @@
-|  _**Applications**_ -- A list of programs that should link to libproxy: | | | | | |
-|:------------------------------------------------------------------------|:|:|:|:|:|
+# Applications
+
+A list of programs that should link to libproxy.
+
 | **Name** | **Website** | **Maling list** | **Bug URL** | **Contacted?** | **Adopted?** |
+|----------|-------------|-----------------|-------------|----------------|--------------|
 | libsoup | http://live.gnome.org/LibSoup | http://mail.gnome.org/mailman/listinfo/libsoup-list | http://bugzilla.gnome.org/show_bug.cgi?id=502103 | YES | YES |
 | libcurl | http://curl.haxx.se/libcurl/ | http://curl.haxx.se/mail/list.cgi?list=curl-library | http://sourceforge.net/tracker/index.php?func=detail&aid=1855054&group_id=976&atid=350976 | YES | no |
-| libneon | http://www.webdav.org/neon/ | 
-
-&lt;mailinglist&gt;
-
- | 
-
-&lt;bug&gt;
-
- | no | YES |
+| libneon | http://www.webdav.org/neon/ |  &lt;mailinglist&gt; | &lt;bug&gt; | no | YES |
 | wget | http://www.gnu.org/software/wget/ | http://wget.addictivecode.org/MailingLists | http://lists.gnu.org/archive/html/bug-wget/2009-08/msg00032.html | YES | no |
 | Gnome | http://www.gnome.org | http://mail.gnome.org/mailman/listinfo/desktop-devel-list | http://bugzilla.gnome.org/ | yes | yes |
 | Pidgin | http://www.pidgin.im | http://pidgin.im/listinfo.html | http://developer.pidgin.im/ticket/4459 | YES | no |
@@ -33,8 +28,13 @@
 | Python | http://www.python.org | http://www.python.org/community/lists/ |  | no | no |
 | .NET/Mono |  |  |  | no | no |
 | Firefox |  |  | https://bugzilla.mozilla.org/show_bug.cgi?id=517655 | no | no |
-|  _**Distributions**_ -- A list of operating systems that should provide libproxy: | | | | | |
+
+## Distributions
+
+A list of operating systems that should provide libproxy.
+
 | **Name** | **Website** | **Mailing list** | **Bug URL** | **Contacted?** | **Packaged?** |
+|----------|-------------|------------------|-------------|----------------|---------------|
 | Ubuntu | http://www.ubuntu.com |  |  | no | yes / jaunty |
 | Fedora | http://www.fedoraproject.org |  | [RedHat Bugzilla](https://bugzilla.redhat.com/show_bug.cgi?id=457035) | yes | yes |
 | Debian | http://www.debian.org |  |  | no | no |
