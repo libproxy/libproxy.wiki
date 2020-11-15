@@ -150,7 +150,7 @@ Config modules read proxy configuration from a source. Every config module has a
 A module can also choose to have no config type.
 
 The config module sources (as of 0.4.15) are:
-<DL ><DT > direct <DD > always return <CODE >direct://</CODE >, this is the global fallback <DT > envvar <DD > reads <CODE >http_proxy</CODE >, <CODE >https_proxy</CODE >, <CODE >ftp_proxy</CODE > and <CODE >no_proxy</CODE > environment variables <DT > gnome <DD > reads <CODE >gconf</CODE > (SESSION) <DT > gnome3 <DD > reads <CODE >gsettings</CODE > (SESSION) <DT > kde <DD > reads <CODE >kconfig</CODE > (SESSION) <DT > wpad <DD > always returns <CODE >wpad://<CODE >, this is used to fall back on autodetect if desired </DL >
+<DL ><DT > direct <DD > always return <CODE >direct://</CODE >, this is the global fallback <DT > envvar <DD > reads <CODE >http_proxy</CODE >, <CODE >https_proxy</CODE >, <CODE >ftp_proxy</CODE > and <CODE >no_proxy</CODE > environment variables <DT > gnome <DD > reads <CODE >gconf</CODE > (SESSION) <DT > gnome3 <DD > reads <CODE >gsettings</CODE > (SESSION) <DT > kde <DD > reads <CODE >kconfig</CODE > (SESSION) <DT > wpad <DD > always returns <CODE >wpad://</CODE >, this is used to fall back on autodetect if desired </DL >
 
 By default, modules are called in the following order:
   1. USER
