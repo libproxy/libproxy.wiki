@@ -129,11 +129,7 @@ for proxy in pf.getProxies(URL):
 **DISCLAIMER: The following has not been declared stable and may change or go away**
 
 In order to provide a wide variety of functionality while keeping the core of libproxy small, we use a module system.  Most of our functionality is provided directly from the backend modules.  There are 5 types of modules, each which provide a certain function:
-  1. config - reads configuration
-  1. ignore - determines whether or not a given ignore pattern matches the current URL
-  1. network - determines whether or not the network topology has changed
-  1. pacrunner - evaluates a PAC file in a given javascript interpreter
-  1. wpad - implements the "guts" of the wpad detection
+<DL ><DT > config <DD > reads configuration <DT > ignore <DD > determines whether or not a given ignore pattern matches the current URL <DT > network <DD > determines whether or not the network topology has changed <DT > pacrunner <DD > evaluates a PAC file in a given javascript interpreter <DT > wpad <DD > implements the "guts" of the wpad detection </DL >
 
 All modules will be loaded at px\_proxy\_factory\_new() and will remain loaded until px\_proxy\_factory\_free() is called.  There are two exceptions to this.  The first is if the plugin type is declared as a singleton.  This is only true in the case of pacrunners and allows us to have only the first javascript engine loaded in memory.  The second case is a SESSION config module (discussed below).  SESSION config modules MUST NOT allow instantiation if the application is not being loaded in the correct session.  Thus, if you are running in GNOME, the KDE SESSION config module will not be loaded.
 
@@ -150,18 +146,11 @@ This functionality exists primarily for our internal testing and for the web-bro
 
 ### Config Modules ###
 Config modules read proxy configuration from a source. Every config module has a type.  There are three confnig types:
-  1. SYSTEM  - Defines configuration on a system-wide basis
-  1. USER    - Defines configuration on a user-wide basis
-  1. SESSION - Defines configuration for this current login session only
+<DL><DT > SYSTEM  <DD > Defines configuration on a system-wide basis <DT >  USER    <DD > Defines configuration on a user-wide basis <DT > SESSION <DD > Defines configuration for this current login session only </DL >
 A module can also choose to have no config type.
 
-The config module sources (as of 0.3.0) are:
-  1. direct - always return "direct://", this is the global fallback
-  1. envvar - reads http\_proxy, https\_proxy, ftp\_proxy and no\_proxy environment variables
-  1. file - reads /etc/proxy.conf (SYSTEM) and/or ~/.proxy.conf (USER)
-  1. gnome - reads gconf (SESSION)
-  1. kde - reads kconfig (SESSION)
-  1. wpad - always returns "wpad://", this is used to fall back on autodetect if desired
+The config module sources (as of 0.4.15) are:
+<DL ><DT > direct <DD > always return <CODE >direct://</CODE >, this is the global fallback <DT > envvar <DD > reads <CODE >http_proxy</CODE >, <CODE >https_proxy</CODE >, <CODE >ftp_proxy</CODE > and <CODE >no_proxy</CODE > environment variables <DT > gnome <DD > reads <CODE >gconf</CODE > (SESSION) <DT > gnome3 <DD > reads <CODE >gsettings</CODE > (SESSION) <DT > kde <DD > reads <CODE >kconfig</CODE > (SESSION) <DT > wpad <DD > always returns <CODE >wpad://<CODE >, this is used to fall back on autodetect if desired </DL >
 
 By default, modules are called in the following order:
   1. USER
