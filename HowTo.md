@@ -133,7 +133,7 @@ In order to provide a wide variety of functionality while keeping the core of li
 
 All modules will be loaded at px\_proxy\_factory\_new() and will remain loaded until px\_proxy\_factory\_free() is called.  There are two exceptions to this.  The first is if the plugin type is declared as a singleton.  This is only true in the case of pacrunners and allows us to have only the first javascript engine loaded in memory.  The second case is a SESSION config module (discussed below).  SESSION config modules MUST NOT allow instantiation if the application is not being loaded in the correct session.  Thus, if you are running in GNOME, the KDE SESSION config module will not be loaded.
 
-### Blaclist/Whitelist ###
+### Blacklist/Whitelist ###
 **ATTENTION! USE THE FOLLOWING FEATURE WITH GREAT CARE! DO NOT USE IT FOR CONFIG MODULES!**
 
 If you want to blacklist certain modules you can use the PX\_MODULE\_BLACKLIST and/or PX\_MODULE\_WHITELIST environmental variables.  For instance, if you are using libproxy in a webkit based browser, you will probably want to force the usage of the webkit pacrunner.  This is done as follows:
@@ -145,7 +145,7 @@ export PX_MODULE_WHITELIST=pacrunner_webkit
 This functionality exists primarily for our internal testing and for the web-browser case I listed above.  For config modules use the PX\_CONFIG\_ORDER functionality described below.
 
 ### Config Modules ###
-Config modules read proxy configuration from a source. Every config module has a type.  There are three confnig types:
+Config modules read proxy configuration from a source. Every config module has a type.  There are three config types:
 <DL><DT > SYSTEM  <DD > Defines configuration on a system-wide basis <DT >  USER    <DD > Defines configuration on a user-wide basis <DT > SESSION <DD > Defines configuration for this current login session only </DL >
 A module can also choose to have no config type.
 
